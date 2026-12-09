@@ -6,6 +6,8 @@
     theme: {
       name: "Paxalpay",
       color: "#0B6E4F",
+      font: "Paxalpay Sans",
+      fontUrl: "https://paxalpay.example/font.woff2",
       logo: "https://paxalpay.example/logo.svg"
     },
     onSuccess: function (result) {
